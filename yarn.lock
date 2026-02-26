@@ -4602,7 +4602,7 @@ __metadata:
     react-spinners: "npm:^0.15.0"
     redux: "npm:^5.0.1"
     redux-logger: "npm:^3.0.6"
-    swiper: "npm:^11.2.1"
+    swiper: "npm:^12.1.2"
     tailwind-merge: "npm:^2.6.0"
     tailwindcss: "npm:^3.4.1"
     tailwindcss-animate: "npm:^1.0.7"
@@ -6474,10 +6474,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"swiper@npm:^11.2.1":
-  version: 11.2.1
-  resolution: "swiper@npm:11.2.1"
-  checksum: 10c0/7260ad4f145d10535dc11aa634ecc736cad42280ee8b12423dfe3568efd9d3c0c5e5dc3d82dde5ebfd98b42a53b7ea6e760ebd22c1bcbb96d43ad8e1520fb7d7
+"swiper@npm:^12.1.2":
+  version: 12.1.2
+  resolution: "swiper@npm:12.1.2"
+  checksum: 10c0/f2597a67c4d647e367a236735bb7779e2833346b332e6d7b8caf48c6b82da52787959e86f06762983ab82b142958690a0d1b9f6fc5a59170a648949b35cfedd0
   languageName: node
   linkType: hard
 
